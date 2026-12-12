@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="sv"><head><meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:">
+<title>Flipping Calc</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<header><img src="flipping-calc.svg" width="38"><strong>Flipping <b>Calc</b></strong>
+<div class="spacer"></div><button id="mode"><span>⚡</span> <b id="level">Annoying</b> ▾</button>
+<button id="sound" title="Ljud">♫</button><button id="theme" title="Byt tema">☼</button><button id="settings" title="Inställningar">⚙</button></header>
+<main>
+<section id="machine">
+<div class="screen">
+<div class="line"><small><i></i> VETENSKAPLIG</small><div class="spacer"></div><button id="rad">RAD</button><button id="deg">DEG</button></div>
+<input id="expr" maxlength="512" placeholder="Skriv ett uttryck…" spellcheck="false" autocomplete="off" aria-label="Uttryck">
+<div id="result" tabindex="0">0</div>
+</div>
+<nav><button id="fx">ƒx　Funktioner</button><button id="plot">∿　Graf</button><button id="matrix">▦　Matris</button><div class="spacer"></div><button id="more" title="Alla extra funktioner">•••　Mer</button></nav>
+<div id="pad"></div>
+</section>
+<aside>
+<article id="pet"><canvas id="scene" width="240" height="100"></canvas>
+<div class="petname"><i></i> MISO <span>LV. <b id="xp">01</b></span></div>
+<div id="speech"></div>
+<div class="line care"><button id="pat">♡　Klappa</button><button id="feed">🥔　Mata</button></div></article>
+<article id="archive"><div class="line"><button id="hist">Historik</button><button id="stats">Statistik</button><div class="spacer"></div><button id="clear" title="Rensa historik">⌫</button></div><div id="entries"></div></article>
+</aside>
+</main>
+<footer><span id="status"></span><div class="spacer"></div><button id="esc"><kbd>ESC</kbd> Nödstopp</button></footer>
+<div id="weather"></div><div id="credits"></div>
+<div id="veil" hidden><article id="dialog" role="dialog" aria-modal="true"><div class="line"><h2 id="title"></h2><div class="spacer"></div><button id="close">✕</button></div><div id="content"></div></article></div>
+<script src="scene.js"></script><script src="chaos.js"></script><button id="hunger" hidden></button><script src="ambience.js"></script><script src="app.js"></script></body></html>

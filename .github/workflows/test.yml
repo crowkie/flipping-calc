@@ -1,0 +1,23 @@
+name: Test
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  windows:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r requirements-windows.txt
+      - run: python -m unittest discover -s tests -p test_engine.py
+      - run: python -I app/windows.py --smoke
+  linux:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update && sudo apt-get install -y python3-gi python3-numpy gir1.2-webkit-6.0 gir1.2-gtk-4.0 xvfb desktop-file-utils
+      - run: desktop-file-validate flipping-calc.desktop
+      - run: /usr/bin/python3 -m unittest discover -s tests
+      - run: xvfb-run -a /usr/bin/python3 -I app/main.py --smoke

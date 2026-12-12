@@ -1,0 +1,14 @@
+[Desktop Entry]
+Name=Flipping Calc
+GenericName=Scientific Calculator
+GenericName[sv]=Vetenskaplig kalkylator
+Comment=Scientific calculator with chaos
+Comment[sv]=Vetenskaplig kalkylator med kaos
+Type=Application
+Exec=flipping-calc
+Icon=flipping-calc
+Categories=Utility;Calculator;
+Keywords=calculator;math;graph;chaos;
+Keywords[sv]=kalkylator;räknare;graf;matematik;kaos;
+Terminal=false
+StartupNotify=true

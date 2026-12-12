@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+*.pkg.tar.*
+*.src.tar.*
+/src/
+/pkg/
+*.log
+.env
+state.json
